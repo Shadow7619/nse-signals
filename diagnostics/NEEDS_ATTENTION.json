@@ -1,13 +1,13 @@
 {
-  "flagged_at": "2026-12-02T08:45:44.509064+00:00",
+  "flagged_at": "2026-12-03T13:22:58.730224+00:00",
   "sectors_total": 14,
   "sectors_with_data": 0,
   "sector_errors": [
-    "NIFTY BANK: Failed to fetch https://www.nseindia.com/api/equity-stockIndices: HTTP 404 for https://www.nseindia.com/api/equity-stockIndices",
-    "NIFTY AUTO: Failed to fetch https://www.nseindia.com/api/equity-stockIndices: HTTP 404 for https://www.nseindia.com/api/equity-stockIndices",
-    "NIFTY IT: Failed to fetch https://www.nseindia.com/api/equity-stockIndices: HTTP 404 for https://www.nseindia.com/api/equity-stockIndices",
-    "NIFTY PHARMA: Failed to fetch https://www.nseindia.com/api/equity-stockIndices: HTTP 404 for https://www.nseindia.com/api/equity-stockIndices",
-    "NIFTY FMCG: Failed to fetch https://www.nseindia.com/api/equity-stockIndices: HTTP 404 for https://www.nseindia.com/api/equity-stockIndices"
+    "NIFTY BANK: Failed to fetch https://www.nseindia.com/api/equity-stockIndices: HTTP 403 for https://www.nseindia.com/api/equity-stockIndices",
+    "NIFTY AUTO: Failed to fetch https://www.nseindia.com/api/equity-stockIndices: HTTP 403 for https://www.nseindia.com/api/equity-stockIndices",
+    "NIFTY IT: Failed to fetch https://www.nseindia.com/api/equity-stockIndices: HTTP 403 for https://www.nseindia.com/api/equity-stockIndices",
+    "NIFTY PHARMA: Failed to fetch https://www.nseindia.com/api/equity-stockIndices: HTTP 403 for https://www.nseindia.com/api/equity-stockIndices",
+    "NIFTY FMCG: Failed to fetch https://www.nseindia.com/api/equity-stockIndices: HTTP 403 for https://www.nseindia.com/api/equity-stockIndices"
   ],
   "stocks_attempted": 0,
   "stocks_succeeded": 0,

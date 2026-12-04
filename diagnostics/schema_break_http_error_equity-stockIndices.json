@@ -1,9 +1,9 @@
 {
   "label": "http_error_equity-stockIndices",
-  "captured_at": "2026-12-03T13:22:58.729418+00:00",
+  "captured_at": "2026-12-04T19:56:54.374439+00:00",
   "expected_keys": [
     "<200 JSON response>"
   ],
-  "note": "HTTP 403 for https://www.nseindia.com/api/equity-stockIndices",
-  "raw_sample": "<HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n \nYou don't have permission to access \"http&#58;&#47;&#47;www&#46;nseindia&#46;in&#47;api&#47;equity&#45;stockIndices&#63;\" on this server.<P>\nReference&#32;&#35;18&#46;a82d3e17&#46;1796304124&#46;48d4cfc3\n<P>https&#58;&#47;&#47;errors&#46;edgesuite&#46;net&#47;18&#46;a82d3e17&#46;1796304124&#46;48d4cfc3</P>\n</BODY>\n</HTML>\n"
+  "note": "HTTP 404 for https://www.nseindia.com/api/equity-stockIndices",
+  "raw_sample": "<!DOCTYPE html>\n<html lang=\"en\">\n  <head>\n    <meta http-equiv=\"Content-Type\" content=\"text/html; charset=utf-8\" />\n<meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\" />\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0\" />\n<title>\n    NSE - Page Not Found\n</title>\n<meta name=\"description\" content=\"\" />\n<meta name=\"keywords\" content=\"NSE - Page Not Found\" />\n<meta name=\"robots\" content=\"index,follow\" />\n<link rel=\"shortcut icon\" href=\"/ass"
 }

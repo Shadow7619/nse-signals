@@ -1,6 +1,6 @@
 {
   "label": "http_error_equity-stockIndices",
-  "captured_at": "2026-12-29T18:49:22.990239+00:00",
+  "captured_at": "2026-12-30T22:51:15.782936+00:00",
   "expected_keys": [
     "<200 JSON response>"
   ],
